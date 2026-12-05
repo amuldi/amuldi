@@ -31,8 +31,8 @@
     </div>
     <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
-    <div align= "center"> <a href=@kshjjmja> <img src="https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=Instagram&logoColor=white&link=@kshjjmja"> </a>
-         <a href=mailto:undae2109@gamil.net> <img src="https://img.shields.io/badge/Gmail-EA4335?style=plastic&logo=Gmail&logoColor=white&link=mailto:undae2109@gamil.net"> </a>
+    <div align= "center"> <a href="https://www.instagram.com/kshjjmja"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=Instagram&logoColor=white&link=https://www.instagram.com/kshjjmja"> </a>
+         <a href=mailto:undae2109@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=plastic&logo=Gmail&logoColor=white&link=mailto:undae2109@gmail.com"> </a>
           </div>  <br> 
     <div align= "center">  </div> 
     </div>
@@ -45,5 +45,5 @@
 <br><br>
 <img src="claude-activity/claude-projects.svg" alt="Projects worked on with Claude Code" />
 <br><br>
-<sub>Made with <a href="https://github.com/amuldi/ClaudeCode_HitMap">ClaudeCode_HitMap</a> · <a href="https://github.com/amuldi/My-Claude-Code-activity">how to add this to your README</a></sub>
+<sub>Made with <a href="https://github.com/amuldi/ClaudeCode_HitMap">ClaudeCode_HitMap</a> · <a href="https://github.com/amuldi/MyClaudeCode_Activity">how to add this to your README</a></sub>
 </div>
