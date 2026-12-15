@@ -38,6 +38,14 @@
     </div>
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amuldi/amuldi/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amuldi/amuldi/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/amuldi/amuldi/output/github-contribution-grid-snake.svg">
+</picture>
+</div>
+
+<div align="center">
 <h2> 📊 GitHub Stats </h2>
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=amuldi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amuldi&layout=compact&theme=tokyonight&hide_border=true" />
