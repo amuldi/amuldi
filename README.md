@@ -38,6 +38,14 @@
     </div>
 
 <div align="center">
+<h2> 📊 GitHub Stats </h2>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=amuldi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amuldi&layout=compact&theme=tokyonight&hide_border=true" />
+<br>
+<img src="https://streak-stats.demolab.com?user=amuldi&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
 <h2> 🤖 Claude Code Activity </h2>
 <img src="claude-activity/claude-prompts-2026.svg" alt="Claude Code prompts in 2026" />
 <br><br>
