@@ -39,7 +39,5 @@
 <br><br>
 <img src="claude-activity/claude-limits-2026.svg" alt="Claude Code plan and usage limits in 2026" />
 <br><br>
-<img src="claude-activity/claude-projects.svg" alt="Projects worked on with Claude Code" />
-<br><br>
 <sub>Made with <a href="https://github.com/amuldi/ClaudeCode_HitMap">ClaudeCode_HitMap</a> · <a href="https://github.com/amuldi/MyClaudeCode_Activity">how to add this to your README</a></sub>
 </div>
