@@ -5,6 +5,15 @@
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🔥 Hello 🔥 </h2>  
     <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;"> Hello, I am a college student developer majoring in big data 😊 </div> 
     </div>
+<div align="center">
+    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> ⚛️ Featured Project </h2>
+    <p>
+      <a href="https://atomfolio.app"><strong>AtomFolio (아톰폴리오)</strong></a> — 국내·미국 주식과 ETF 포트폴리오를 하나의 원자로 시각화하는 무료 웹·iOS 서비스<br/>
+      <a href="https://atomfolio.app">atomfolio.app</a> ·
+      <a href="https://atomfolio.app/gurus">유명 투자자 13F 포트폴리오</a> ·
+      <a href="https://atomfolio.app/dividend-calendar">월배당 계산기</a>
+    </p>
+</div>
     <div align="center">
 <h2> 🛠️ Tech Stacks </h2>
 <img src="assets/tech-stack.png" alt="Tech Stack" width="484" />
@@ -13,6 +22,7 @@
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
     <div align= "center"> <a href="https://www.instagram.com/kshjjmja"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=Instagram&logoColor=white&link=https://www.instagram.com/kshjjmja"> </a>
          <a href=mailto:undae2109@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=plastic&logo=Gmail&logoColor=white&link=mailto:undae2109@gmail.com"> </a>
+         <a href="https://atomfolio.app"> <img src="https://img.shields.io/badge/AtomFolio-000000?style=plastic&logo=googlechrome&logoColor=white"> </a>
           </div>  <br> 
     <div align= "center">  </div> 
     </div>
